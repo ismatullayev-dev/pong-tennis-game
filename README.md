@@ -1,19 +1,21 @@
-# Paddle Tennis — v2.0
+# Tennis o‘yini — V2.0
 
-Two-player arcade tennis based on Ismatullayev Kamronbek's original project idea.
+Ismatullayev Kamronbekning dastlabki loyiha g‘oyasi asosida qayta tiklangan ikki kishilik o‘yin.
 
-## Play
-Python 3.10+ and Tkinter desktop required.
-Run `python tennis_v2.py`. Left: W/S. Right: Up/Down. First to seven wins.
+## O‘ynash
+Python 3.10+ va Tkinter grafik muhiti kerak.
+```bash
+python tennis_v2.py
+python -m unittest discover -v
+```
+Chap o‘yinchi W/S, o‘ng o‘yinchi yuqori/pastki strelkalar bilan harakatlanadi. Birinchi 7 ochko olgan g‘olib.
 
-## Architecture
-- `config.py`: court and scoring constants
-- `paddle.py`: constrained paddle movement
-- `ball.py`: ball motion and wall rebounds
-- `game.py`: match state and collision rules
-- `scoreboard.py`: scores and winner
-- `tennis_v2.py`: Turtle rendering and keyboard events
-- `main.py`: original demo retained
-- `test_v2.py`: headless tests
-
-Run all tests with `python -m unittest discover -v`.
+## Fayllar tuzilishi
+- config.py — maydon va hisob sozlamalari.
+- paddle.py — raketka harakati.
+- ball.py — to‘p harakati.
+- game.py — o‘yin qoidalari va to‘qnashuvlar.
+- scoreboard.py — hisob va g‘olib.
+- tennis_v2.py — Turtle grafikasi va klaviatura.
+- main.py — avvalgi versiya.
+- test_v2.py — avtomatik testlar.
